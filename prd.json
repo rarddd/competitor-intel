@@ -1,0 +1,87 @@
+{
+  "project": "Competitor Intel Bot",
+  "branchName": "ralph/competitor-intel",
+  "description": "Monitor competitor protocols (Hyperbeat, Veda, Hypervault, Mellow, Yearn, Superform, Flying Tulip) for TVL, product, and social activity",
+  "userStories": [
+    {
+      "id": "US-001",
+      "title": "Create project structure and competitor list",
+      "description": "As a developer, I want structured competitor tracking",
+      "acceptanceCriteria": [
+        "Create data/competitors/, data/alerts/, data/snapshots/",
+        "Create src/core/, src/monitors/, src/alerts/",
+        "Define Competitor interface: name, handles (x, discord), addresses (contracts), last_checked",
+        "Seed competitors: Hyperbeat, Veda, Hypervault, Mellow Finance, Yearn, Superform, Flying Tulip",
+        "Create package.json with TypeScript setup",
+        "Typecheck passes"
+      ],
+      "priority": 1,
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "US-002",
+      "title": "Build Twitter activity monitor",
+      "description": "As Ali, I want competitor Twitter activity tracked",
+      "acceptanceCriteria": [
+        "Create src/monitors/twitter.ts with monitorTwitter(competitor)",
+        "Use bird skill to fetch recent tweets",
+        "Detect: new product announcements, partnerships, funding news",
+        "Track engagement metrics on their posts",
+        "Store in data/snapshots/{competitor}_{date}.json",
+        "Typecheck passes"
+      ],
+      "priority": 2,
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "US-003",
+      "title": "Build TVL tracking",
+      "description": "As Ali, I want competitor TVL changes monitored",
+      "acceptanceCriteria": [
+        "Create src/monitors/tvl.ts with trackTVL(competitor)",
+        "Fetch TVL from DeFiLlama API",
+        "Calculate daily/weekly change percentages",
+        "Alert if TVL changes >10% in 24h",
+        "Store historical TVL data",
+        "Typecheck passes"
+      ],
+      "priority": 3,
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "US-004",
+      "title": "Implement alert system",
+      "description": "As Ali, I want alerts on significant competitor moves",
+      "acceptanceCriteria": [
+        "Create src/alerts/engine.ts with processAlerts()",
+        "Alert types: tvl_spike, new_product, partnership, funding",
+        "Severity levels: info, important, urgent",
+        "Send via Telegram with context",
+        "Debounce to avoid spam (max 1 alert per competitor per 4h)",
+        "Typecheck passes"
+      ],
+      "priority": 4,
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "US-005",
+      "title": "Create daily competitor digest",
+      "description": "As Ali, I want a daily summary of competitor activity",
+      "acceptanceCriteria": [
+        "Create src/alerts/digest.ts with generateCompetitorDigest()",
+        "Summarize: TVL changes, notable tweets, product updates",
+        "Rank by importance",
+        "Include market context if relevant",
+        "Send via Telegram at 8am SGT",
+        "Typecheck passes"
+      ],
+      "priority": 5,
+      "passes": false,
+      "notes": ""
+    }
+  ]
+}

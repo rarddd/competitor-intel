@@ -1,0 +1,60 @@
+{
+  "competitors": [
+    {
+      "id": "hyperbeat",
+      "name": "Hyperbeat",
+      "handles": {
+        "x": "hyperbeat_xyz"
+      },
+      "defillama_slug": "hyperbeat"
+    },
+    {
+      "id": "veda",
+      "name": "Veda",
+      "handles": {
+        "x": "vaboratory"
+      },
+      "defillama_slug": "veda"
+    },
+    {
+      "id": "hypervault",
+      "name": "Hypervault",
+      "handles": {
+        "x": "hypervaultxyz"
+      },
+      "defillama_slug": "hypervaults"
+    },
+    {
+      "id": "mellow-finance",
+      "name": "Mellow Finance",
+      "handles": {
+        "x": "maboratoryllowprotocol"
+      },
+      "defillama_slug": "mellow-protocol"
+    },
+    {
+      "id": "yearn",
+      "name": "Yearn",
+      "handles": {
+        "x": "yeaboratoryrnfi"
+      },
+      "defillama_slug": "yearn-finance"
+    },
+    {
+      "id": "superform",
+      "name": "Superform",
+      "handles": {
+        "x": "superaboratoryformxyz"
+      },
+      "defillama_slug": "superform"
+    },
+    {
+      "id": "flying-tulip",
+      "name": "Flying Tulip",
+      "handles": {
+        "x": "FlyingTulip_"
+      },
+      "defillama_slug": "flying-tulip"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 {
   "name": "competitor-intel",
   "version": "0.1.0",
+  "type": "module",
   "description": "Competitor Intelligence Bot for DeFi protocols",
   "main": "dist/index.js",
   "scripts": {
